@@ -1,0 +1,1 @@
+# Mein Kahan Hoon (??? ???? ???)`n`nFinal Urdu/Pashto location, route, navigation and voice assistant.`n`n## Run`n`n1. `pip install -r requirements.txt``n2. Add `GEMINI_API_KEY` to Streamlit Secrets.`n3. `streamlit run app.py``n`nDo not commit API keys.
